@@ -12,4 +12,4 @@ y el diseño de modelos en FreeCad
 * A01752228@tec.mx
 
 ## Fecha
-Septiembre/Diciembre 2023
+* Septiembre/Diciembre 2023
