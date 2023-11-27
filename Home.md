@@ -6,6 +6,9 @@ Principalmete te puedes apoyar en este repositorio para aprender a diseñar circ
 y el diseño de modelos en FreeCad
 
 
+##Datos alumno
+Alan Josué Melgar Fuentes
+aj.melgar.2023@alumnos.urjc.es
 
-## Alan Josué Melgar Fuentes
-## Septiembre/Diciembre 2023
+##Fecha
+Septiembre/Diciembre 2023
