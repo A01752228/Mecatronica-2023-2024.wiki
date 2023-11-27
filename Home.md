@@ -7,9 +7,9 @@ y el diseño de modelos en FreeCad
 
 
 ## Datos alumno
-Alan Josué Melgar Fuentes
-aj.melgar.2023@alumnos.urjc.es
-A01752228@tec.mx
+* Alan Josué Melgar Fuentes
+* aj.melgar.2023@alumnos.urjc.es
+* A01752228@tec.mx
 
 ## Fecha
 Septiembre/Diciembre 2023
