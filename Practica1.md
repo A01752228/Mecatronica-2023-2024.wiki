@@ -24,3 +24,8 @@ Agregas una descripcion al cambio que hiciste y oprimes Commit :)
 Finalmemte oprimes el boton de Sync Changes
 
 ![image](https://github.com/A01752228/MiWIKI/assets/69489848/bbeab9c4-74f8-47e7-813e-26528d70353f)
+
+Listo 👍, ya puedes ver como quedó tu nueva modificación de tu repositorio en GitHub
+
+![image](https://github.com/A01752228/MiWIKI/assets/69489848/6f05fea7-e1df-4b27-8f87-a01ddcec4e36)
+  
