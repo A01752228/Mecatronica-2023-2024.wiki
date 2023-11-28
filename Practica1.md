@@ -13,6 +13,7 @@ Desarrollo del diseño de nuestro repositorio:
   
 ## Actididades a realizar dentro de la Práctica 1
 
+### Reto 1
 a) Crea los ficheros de texto prueba1.txt, prueba2.txt, prueba3.txt y prueba4.txt desde el VSCode. Mete en cada uno de ellos un texto cualquiera, de la longitud que quieras
 
 ![image](https://github.com/A01752228/MiWIKI/assets/69489848/1e69ab0c-b072-4a9a-b33e-a878e9aef5f6)
