@@ -35,6 +35,29 @@ a) Imagen:
 
 b) Imagen: 
 
-![image](https://github.com/A01752228/MiWIKI/assets/69489848/9685158a-86ea-40a1-996e-8e26e5865c42)
+![image](https://github.com/A01752228/MiWIKI/assets/69489848/4acf73c8-4636-40f7-9c1c-53d36c000cae)
+
+### Reto 3
+
+a) Elimina el fichero prueba4.txt del repositorio, que añadiste en el ejercicio 1. Haz un commit con este cambio
+
+![image](https://github.com/A01752228/MiWIKI/assets/69489848/665da419-a853-4c80-b289-c4dc308fa8ff)
+
+b) Mover un fichero de una carpeta a otra implica dos operaciones: una de eliminación y otra de añadir un fichero nuevo. 
+Mueve los ficheros prueba1.txt, prueba2.txt y prueba3.txt a la carpeta Prueba que deberás crear. Haz un commit con todos los cambios del apartado b
+
+![image](https://github.com/A01752228/MiWIKI/assets/69489848/fcae8f6c-3d15-4376-a1dd-de9077b87811)
+
+### Reto 4
+a) Añade en el fichero README.md la siguiente línea al final:
+
+![image](https://github.com/A01752228/MiWIKI/assets/69489848/93771347-4791-4a01-baa2-763ae295220d)
+
+b) Haz el commit y súbelo al repositorio
+
+![image](https://github.com/A01752228/MiWIKI/assets/69489848/11bae83b-33a1-41ef-b4f2-04ea9ad14a0a)
+
+
+![image](https://github.com/A01752228/MiWIKI/assets/69489848/37cadbe0-5ee4-415f-ac4b-3f70fb735ab9)
 
 
