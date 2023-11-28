@@ -55,9 +55,9 @@ a) Añade en el fichero README.md la siguiente línea al final:
 
 b) Haz el commit y súbelo al repositorio
 
-![image](https://github.com/A01752228/MiWIKI/assets/69489848/11bae83b-33a1-41ef-b4f2-04ea9ad14a0a)
-
-
 ![image](https://github.com/A01752228/MiWIKI/assets/69489848/37cadbe0-5ee4-415f-ac4b-3f70fb735ab9)
 
+c) Entra en tu repositorio remoto de github con el navegador, y ve hasta la carpeta P0. Observa lo que ha ocurrido...
+
+![image](https://github.com/A01752228/MiWIKI/assets/69489848/ab9cf5fa-7142-4eb8-a03b-c6a7b9dddad3)
 
