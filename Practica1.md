@@ -26,3 +26,15 @@ c) Sincroniza el repositorio y comprueba que los 4 ficheros se han subido, y que
 
 ![image](https://github.com/A01752228/MiWIKI/assets/69489848/830a7348-e40c-43cf-85ba-f579e419464a)
 
+### Reto 2
+Sube estas dos imágenes al repositorio, cada una con su propio commit:
+
+a) Imagen:
+
+![image](https://github.com/A01752228/MiWIKI/assets/69489848/d4354575-5857-4a70-b434-ff4cc681f42d)
+
+b) Imagen: 
+
+![image](https://github.com/A01752228/MiWIKI/assets/69489848/9685158a-86ea-40a1-996e-8e26e5865c42)
+
+
