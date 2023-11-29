@@ -1,0 +1,4 @@
+Primero se dió una introducción a los lenguajes de marcado, 
+
+
+son sistemas de anotación que se utilizan para dar formato, estructura y presentación a un texto. El objetivo principal de los lenguajes de marcado es facilitar la interpretación de la información por parte de las computadoras, así como mejorar la legibilidad del contenido para los seres humanos. Algunos ejemplos comunes de lenguajes de marcado son HTML (HyperText Markup Language) para la creación de páginas web y XML (eXtensible Markup Language) para el intercambio de datos. Estos lenguajes son fundamentales en el desarrollo web y en la organización y estandarización de la información.
