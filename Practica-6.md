@@ -12,7 +12,7 @@ En la tarjeta se ve así:
 
 ![Imagen de WhatsApp 2023-12-04 a las 01 59 40_d4f8a584](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/4f66d97c-c7db-4051-8805-2750bffc1f7c)
 
-# Ejercicio 1.1
+## Ejercicio 1.1
 Ahora se va a hacer lo mismo, pero encendiendo el led 0 y el 7
 
 ![image](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/8bcfce34-2a12-4c37-bc08-5addf3ce9e65)
@@ -21,7 +21,7 @@ Viendose así en la tarjeta:
 
 ![Imagen de WhatsApp 2023-12-04 a las 02 01 53_201b975a](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/1af5c91c-933c-4d54-991a-85c1c207cc26)
 
-# Ejercicio 1.2
+## Ejercicio 1.2
 Ahora vamos a encender 4 leds, lo que podemos notar aquí es que asignamos un solo bit en 1 para las 4 salidas y no es necesario tener 4.
 
 ![image](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/ccb9fcd7-1d58-4a45-90c8-8737172e1763)
@@ -30,7 +30,7 @@ Viendose así:
 
 ![Imagen de WhatsApp 2023-12-04 a las 02 08 18_a3297f7d](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/ff1bd952-7b55-4702-ab2a-3d41f721f2c2)
 
-# Ejercicio 1.3
+## Ejercicio 1.3
 
 Ahora se van a encender 8 leds
 
@@ -61,7 +61,7 @@ Viendose así:
 
 https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/15022a29-2746-4e2b-ab62-e7099ace633a
 
-# Ejercicio 3.1
+## Ejercicio 3.1
 
 Ahora se van a tener los 2 botones los cuales, fueron asignados a diferentes pines.
 
@@ -73,7 +73,7 @@ Viendose así:
 https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/8734c3df-df56-4b1b-ad7a-6bd999b5f03d
 
 
-# Ejercicio 3.2
+## Ejercicio 3.2
 
 Ahora, en este caso se van a encerder los leds pares con un boton e impares con un segundo boton.
 
@@ -83,4 +83,12 @@ Viendose así:
 
 https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/adb71f44-bf50-44da-b40a-a84c5bd7aaf7
 
-# 
+# Ejercicio 4
+
+En este ejercicio vamos a apagar un led al presionar el boton
+
+![image](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/b7b7d3d3-ac37-4c5b-a5f6-420da03b568b)
+
+Viendose así:
+
+
