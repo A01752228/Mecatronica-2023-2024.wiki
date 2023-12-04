@@ -57,10 +57,20 @@ A continuacion vamos a utilizar un led para dar la salida en alto, y que de esta
 
 ![image](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/3fc40221-03e5-4a08-ade5-30cd0c672118)
 
-
 Viendose así:
 
 https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/15022a29-2746-4e2b-ab62-e7099ace633a
+
+# Ejercicio 3.1
+
+Ahora se van a tener los 2 botones los cuales, fueron asignados a diferentes pines.
+
+![image](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/97b58c74-fbe9-41d2-b98b-0bc7f4375ef2)
+
+
+Viendose así:
+
+https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/8734c3df-df56-4b1b-ad7a-6bd999b5f03d
 
 
 
