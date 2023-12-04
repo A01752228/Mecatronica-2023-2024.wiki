@@ -193,5 +193,38 @@ Quedando así:
 
 https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/4c6477f6-8d1e-4e6c-9f93-1252b28d4a4e
 
+# Video Juego 4
+
+Aquí ahora vamos a poder ponerle un sentido y velocidad a nuestra animación
+
+![image](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/59b41dee-5a98-4745-82ad-19a036cd333b)
+
+Quedando hacia un sentido adelante:
+
+https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/9a93fdde-e1c3-467f-b505-cf7b5deb91d1
+
+Y hacia atras:
+
+https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/8f445eaf-75e1-4389-b28a-bc7d8a5034ff
+
+# Video Juego 5
+
+Aquí vamos a hacer algo similar, pero vamos a controlarlo desde un pulsador
+
+![image](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/e1539cf7-bbf1-4068-a702-1c7e9283bbd5)
+
+Quedando así:
+
+https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/61a6d045-4c03-438f-b6ab-f9295d076238
+
+# Video Juego 6
+
+Movimiento hacia adelante y hacia atras con los botones
+
+![image](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/9dd25f74-be13-4d1a-a1d3-edb671fbb141)
+
+Viendose así:
+
+https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/2c97c2d2-ab52-4cb1-8790-22fe07d500da
 
 
