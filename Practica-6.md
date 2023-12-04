@@ -113,5 +113,16 @@ Lo que resulta como:
 
 https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/584a5434-e2ee-48d2-bc06-0d584546e7e0
 
+# Ejercicio 6
+
+En este circuito vamos a prender los leds pared en opocision a los impares
+
+![image](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/26daf5d4-941b-4992-ab86-1eab4d3f5393)
+
+Viendose así:
+
+https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/bca220b6-6b26-4d43-9b11-af5cdf2d8d08
+
+
 
 
