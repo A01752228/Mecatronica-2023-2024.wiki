@@ -73,6 +73,15 @@ Viendose así:
 https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/8734c3df-df56-4b1b-ad7a-6bd999b5f03d
 
 
+# Ejercicio 3.2
+
+Ahora, en este caso se van a encerder los leds pares con un boton e impares con un segundo boton.
+
+![image](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/220788af-fc3d-4d56-8d9d-a7732e673fd0)
+
+Viendose así:
+
+https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/adb71f44-bf50-44da-b40a-a84c5bd7aaf7
 
 
 
