@@ -103,6 +103,15 @@ Viendose así:
 
 https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/3c75f695-2b4c-4ba6-a3bb-7d87a8f4988b
 
+#Ejercicio 5
+
+En este ejercicio te vamos a encender 2 led en oposicion
+
+![image](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/5ea951b6-f952-4146-8a08-d0dc26e86649)
+
+Lo que resulta como:
+
+https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/584a5434-e2ee-48d2-bc06-0d584546e7e0
 
 
 
