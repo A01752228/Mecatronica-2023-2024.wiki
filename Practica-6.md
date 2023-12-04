@@ -83,5 +83,4 @@ Viendose así:
 
 https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/adb71f44-bf50-44da-b40a-a84c5bd7aaf7
 
-
-
+# 
