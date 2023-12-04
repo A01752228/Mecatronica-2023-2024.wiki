@@ -51,5 +51,18 @@ Viendose así en la tarjeta:
 
 ![Imagen de WhatsApp 2023-12-04 a las 02 22 34_515cd380](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/7735abd0-d132-48f9-9adf-e1cbe347796e)
 
+# Ejercicio 3
+
+A continuacion vamos a utilizar un led para dar la salida en alto, y que de esta manera se puede encender el led 0
+
+![image](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/3fc40221-03e5-4a08-ade5-30cd0c672118)
+
+
+Viendose así:
+
+https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/15022a29-2746-4e2b-ab62-e7099ace633a
+
+
+
 
 
