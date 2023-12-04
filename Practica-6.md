@@ -123,7 +123,7 @@ Viendose así:
 
 https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/bca220b6-6b26-4d43-9b11-af5cdf2d8d08
 
-# Ejercicio 7:
+# Ejercicio 7
 
 Aquí se implementó el uso de dos leds y dos pulsadores en buses
 
@@ -143,6 +143,15 @@ Quedando así:
 
 https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/20a10a08-0192-44f9-8e72-3cb1b8236db8
 
+# Ejercicio 9
+
+En este ejercicio se van a encender los leds en base a el numero ingresado
+
+![image](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/8dc56030-482f-4f7d-aee1-df49e674afb2)
+
+Viendo esto:
+
+![Imagen de WhatsApp 2023-12-04 a las 15 46 23_ee5154c8](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/a0e8b510-11e0-4f88-ae94-82150c719824)
 
 
 
