@@ -30,5 +30,26 @@ Viendose así:
 
 ![Imagen de WhatsApp 2023-12-04 a las 02 08 18_a3297f7d](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/ff1bd952-7b55-4702-ab2a-3d41f721f2c2)
 
+# Ejercicio 1.3
+
+Ahora se van a encender 8 leds
+
+![image](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/2836316c-ef74-4724-a5ab-c7329332dd0e)
+
+
+Viendose así: 
+
+![Imagen de WhatsApp 2023-12-04 a las 02 13 21_0b8815cc](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/7aeab134-bbe7-4e24-977b-61fa995694b1)
+
+# Ejercicio 2
+
+A continueación se plantea la problemática de poder tener muchos cables dentro de nuestro sistema, por lo tanto se van a sustituir y se haran un cambio con etiquetas.
+
+![image](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/c294e710-66e1-4a17-8146-c0a5473590d0)
+
+Viendose así en la tarjeta:
+
+![Imagen de WhatsApp 2023-12-04 a las 02 22 34_515cd380](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/7735abd0-d132-48f9-9adf-e1cbe347796e)
+
 
 
