@@ -91,4 +91,18 @@ En este ejercicio vamos a apagar un led al presionar el boton
 
 Viendose así:
 
+https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/653d9091-9583-4882-bc1a-4c2aeb794f9e
+
+## Ejercicio 4.1
+
+Diferencia entre el uso de la compuerta Not y no.
+
+![image](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/bec3d2b2-ca24-4e90-bde4-0666ae8a80bd)
+
+Viendose así:
+
+https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/3c75f695-2b4c-4ba6-a3bb-7d87a8f4988b
+
+
+
 
