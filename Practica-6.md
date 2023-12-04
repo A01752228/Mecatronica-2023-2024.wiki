@@ -153,6 +153,45 @@ Viendo esto:
 
 ![Imagen de WhatsApp 2023-12-04 a las 15 46 23_ee5154c8](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/a0e8b510-11e0-4f88-ae94-82150c719824)
 
+# Ejercicio 10
+
+En este ejercicio, se separaron y luego se juntaron esos buses.
+
+![Imagen de WhatsApp 2023-12-04 a las 20 02 34_d3ec2c70](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/c6a0cddc-775b-4399-8df4-e51386e56e55)
+
+Quedando así:
+
+![Imagen de WhatsApp 2023-12-04 a las 20 05 45_1e082522](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/0e8734b1-7da6-4474-a92f-69098c3c23ec)
+
+# Video Juego 1
+
+Aquí lo que tenemos es la representacion de una entrada de 0 a 255
+
+![image](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/066d29b0-3b4c-4d6a-bb19-f3eb040bd96d)
+
+Viendose así:
+
+![Imagen de WhatsApp 2023-12-04 a las 19 56 03_564b743b](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/2479c487-6ff7-4e44-90bb-92b93adeaca9)
+
+# Video Juego 2
+
+Aquí vamos a ver representado un led, el cual va a poder ir avanzando a la siguente posicion (pin) a la hora de presionar el boton
+
+![image](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/423b6a1f-3d97-4023-bc55-40df624121dd)
+
+Quedando así:
+
+https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/fa7a8b03-e287-4497-8211-495fe1c5bb1b
+
+# Video Juego 3
+
+Ahora se va a hacer el mismo ejercicio, pero ahora se va a mover como animación.
+
+![image](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/ce0cfd6c-0645-46bb-a657-9f4588d343ee)
+
+Quedando así:
+
+https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/4c6477f6-8d1e-4e6c-9f93-1252b28d4a4e
 
 
 
