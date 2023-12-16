@@ -8,7 +8,7 @@ Así se escucha:
 
 https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/70e5e8fe-5ebd-4de7-ac6e-aaa613fff211
 
-Reto 2: Tocar la escala musical
+# Reto 2: Tocar la escala musical
 ¿Serías capaz de hacer un circuito que toque las 4 notas musicales anteriores una a continuación de la otra? Cada nota debe durar 1 segundo y luego pasar a la siguiente.
 
 ![image](https://github.com/A01752228/Mecatronica-2023-2024/assets/69489848/fce7c3fd-d733-4423-86df-db008e993a02)
